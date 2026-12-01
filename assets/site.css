@@ -248,37 +248,6 @@ h1 strong { font-weight: 740; }
   text-align: center;
 }
 
-.profile-social {
-  display: flex;
-  justify-content: center;
-  gap: .7rem;
-  margin-top: .8rem;
-}
-
-.profile-social a {
-  display: grid;
-  place-items: center;
-  width: 2.6rem;
-  height: 2.6rem;
-  color: var(--accent);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: .65rem;
-  text-decoration: none;
-}
-
-.profile-social a:hover {
-  color: var(--background);
-  background: var(--accent);
-  border-color: var(--accent);
-}
-
-.profile-social svg {
-  width: 1.35rem;
-  height: 1.35rem;
-  fill: currentColor;
-}
-
 .profile-links {
   display: flex;
   flex-wrap: wrap;
